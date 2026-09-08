@@ -1,8 +1,8 @@
 # zhijie-writing
 
-`zhijie-writing` 是一个面向 Codex / AI Agent 的知识视频写作 Skill，使用纯 UTF-8 Markdown，可在支持 Agent Skills 约定的不同 Agent 环境中复用。
+`zhijie-writing` 是一个面向 Codex / AI Agent 的文字写作 Skill（更偏向知识视频场景），使用纯 Markdown，可在支持 Agent Skills 约定的不同环境中复用。
 
-它帮助 Agent 把一个宽泛的话题，转化为结构清晰、证据驱动、适合普通观众理解的知识视频选题、研究 brief、论证地图、大纲、脚本和视觉方案。
+它帮助 Agent 把一个宽泛的话题，转化为结构清晰、证据驱动、适合普通观众理解的知识选题、研究 brief、论证地图、大纲、脚本和视觉方案。
 
 它追求的是可复用的知识解释能力，不是模仿某个创作者的口头禅或固定句式。
 
