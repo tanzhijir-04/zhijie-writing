@@ -181,14 +181,16 @@ skills/zhijie-writing/
 │   ├── transitions.md
 │   ├── language.md
 │   ├── visual-thinking.md
-│   └── endings.md
+│   ├── endings.md
+│   ├── quality-gates.md
+│   └── handoffs.md
 ├── templates/                       # 可直接填写的工作模板
 └── examples/abstract-examples.md    # 不依赖外部语料的合成示例
 ```
 
 ## 质量门
 
-交付前至少检查以下项目，并给出 `PASS`、`WARNING` 或 `FAIL`：
+脚本和完整审查应检查以下项目，并给出 `PASS`、`WARNING`、`FAIL` 或附理由的 `N/A`：
 
 - CORE QUESTION：问题是否具体且可回答
 - SOURCE/EVIDENCE：核心事实是否有合适来源
@@ -200,11 +202,15 @@ skills/zhijie-writing/
 - VISUAL：视觉是否承担明确的解释任务
 - ENDING：是否回答开头问题并交代限制
 
-任何 `FAIL` 都必须附带具体修复动作。
+每个 `WARNING` 或 `FAIL` 都应指向具体位置并给出修复动作；材料不足或不适用时可标记 `N/A` 并说明原因。核心事实缺少已核验支撑或核心因果推论不成立时，交付物只能标记为待修复草稿。判定标准见 [质量门](skills/zhijie-writing/references/quality-gates.md)。
+
+来源账本以 C（主张）、S（来源）、E（证据）、B（段落）贯穿不同阶段，区分发现来源、仅读摘要和实际阅读原文。来源或论点变化后，按 [阶段交接规则](skills/zhijie-writing/references/handoffs.md) 更新受影响内容。
+
+可查看 [城市热岛真实来源示例](examples/urban-heat-island.md) 和 [行为评测方案](evals/README.md)。示例是基于公开资料构造的演示，不代表已完成真实用户研究或模型对照实验。
 
 ## 独立性与版权边界
 
-这个 Skill 运行时不需要原始训练语料，也不会检索、拼接或保存某个创作者的原文。示例文件使用合成内容；Skill 保存的是选题、研究、解释、组织和审查规则。
+这个 Skill 运行时不需要原始训练语料，也不会检索、拼接或保存某个创作者的原文。Skill 内置抽象示例使用合成内容；仓库案例使用标明来源的公开资料，案例中的初稿和审查是为演示构造的。Skill 保存的是选题、研究、解释、组织和审查规则。
 
 ## 作者
 
@@ -221,7 +227,7 @@ skills/zhijie-writing/
 python -X utf8 <path-to-skill-creator>/scripts/quick_validate.py skills/zhijie-writing
 ```
 
-本项目的开发测试在生成环境中完成，公开仓库默认只发布 Skill 本体和 README，不要求使用者安装本项目的分析语料或开发测试环境。
+格式校验不等同于行为验证。仓库提供可复现的行为评测场景和记录模板；任何对照结果需实际运行后另行记录。
 
 ## License
 

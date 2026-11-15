@@ -1,13 +1,10 @@
 # Argument Map
 
-## Core question
+## Core question and scope
 
-## Main claim
-
-| Claim ID | Claim | Evidence IDs | Explanation | Inference | Consequence | Confidence | Repair |
+| Claim ID | Claim | Evidence IDs | Explanation | Inference | Consequence | Confidence / boundary | Gap / repair |
 |---|---|---|---|---|---|---|---|
 
 ## Counterargument or boundary
 
 ## Unresolved uncertainty
-

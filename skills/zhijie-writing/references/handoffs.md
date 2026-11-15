@@ -1,0 +1,7 @@
+# Handoffs and revision propagation
+
+Use stable identifiers rather than renumbering existing items. A claim C maps to one or more evidence records E, each referencing source S and a locator when known. Record unavailable or unchecked evidence as such; only verified E records have an actually checked relevant passage. A block B lists its relevant C/E IDs. Script passages and visual cues refer to B and their C/E IDs. A single source can support multiple claims, and a claim can appear in multiple blocks.
+
+At each handoff record the core question, scope/audience, IDs, relevant limitations, and outstanding gaps. For stand-alone requests, use supplied artifacts and label missing links unknown; do not fabricate upstream work. A user-approved outline is approved only if the user explicitly approved it. When the user asks for one-pass delivery, proceed with a provisional outline and label it as such; ask before continuing only when essential missing information makes an answer impossible or the user explicitly requested a checkpoint.
+
+When an S or E is changed, withdrawn or found inaccessible: (1) identify linked C rows, (2) find every affected B, script passage and visual, (3) weaken, replace, remove or mark unsupported claims, (4) update transitions and ending if their premises changed, and (5) rerun relevant quality gates. If the main answer changes, revisit the core question and overall outline. Record changed IDs, checks and open gaps; retain unchanged IDs. Never mark an inaccessible original as verified merely because a downstream artifact cites it.

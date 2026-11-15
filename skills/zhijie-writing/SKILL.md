@@ -21,21 +21,21 @@ For installation, discovery, loading order, mode selection, fallback behavior, a
 4. Introduce the smallest model that preserves the causal relationship, then ground it before adding precision.
 5. Label every outline transition semantically: `Question→Answer`, `Cause→Effect`, `Claim→Evidence`, `General→Specific`, `Step→Next Step`, `Expected→Actual`, `Model→Exception`, or `Problem→Deeper Problem`.
 6. Close the opening information gap before adding broader implications.
-7. Use PASS / WARNING / FAIL quality gates; give a repair when a gate is not PASS.
+7. Use PASS / WARNING / FAIL quality gates; give a repair for WARNING or FAIL, or N/A with a reason when a gate cannot be assessed.
 
 ## Route by requested mode
 
-Read only the references needed for the current mode:
+Read only the references needed for the current mode. For any request to revise existing work after a source or claim changes, also read [handoffs](references/handoffs.md):
 
 | Mode | Read | Required output |
 |---|---|---|
 | TOPIC | [topic-selection](references/topic-selection.md), [hooks](references/hooks.md) | topic thesis, core question, audience/K0, candidate hook |
-| RESEARCH | [research](references/research.md), [evidence](references/evidence.md) | research brief and source ledger |
-| ARGUMENT | [arguments](references/arguments.md), [evidence](references/evidence.md), [transitions](references/transitions.md) | argument map with claim/evidence/inference links |
-| OUTLINE | [narrative](references/narrative.md), [pacing](references/pacing.md), [transitions](references/transitions.md) | block-level outline and K0→Kn states |
-| SCRIPT | [language](references/language.md), [explanation](references/explanation.md), [endings](references/endings.md) | narration with visual cues and quality report |
+| RESEARCH | [research](references/research.md), [evidence](references/evidence.md), [research-brief](templates/research-brief.md) | research brief and source ledger |
+| ARGUMENT | [arguments](references/arguments.md), [evidence](references/evidence.md), [transitions](references/transitions.md), [argument-map](templates/argument-map.md) | argument map with claim/evidence/inference links |
+| OUTLINE | [narrative](references/narrative.md), [pacing](references/pacing.md), [transitions](references/transitions.md), [video-outline](templates/video-outline.md) | block-level outline and K0→Kn states |
+| SCRIPT | [language](references/language.md), [explanation](references/explanation.md), [endings](references/endings.md), [script](templates/script.md), [quality-gates](references/quality-gates.md) | narration with visual cues and quality report |
 | VISUAL | [visual-thinking](references/visual-thinking.md), [explanation](references/explanation.md) | visual plan tied to narration dependencies |
-| REVIEW | [arguments](references/arguments.md), [pacing](references/pacing.md), [endings](references/endings.md) | PASS/WARNING/FAIL review with fixes |
+| REVIEW | [quality-gates](references/quality-gates.md), [evidence](references/evidence.md), [arguments](references/arguments.md), [pacing](references/pacing.md), [endings](references/endings.md), [script-review](templates/script-review.md) | PASS/WARNING/FAIL review with fixes |
 | FULL PIPELINE | all references; [research-brief](templates/research-brief.md), [argument-map](templates/argument-map.md), [video-outline](templates/video-outline.md), [script](templates/script.md), [script-review](templates/script-review.md), and [abstract-examples](examples/abstract-examples.md) | topic → research → argument → outline → script → visuals → review |
 
 ## Workflow
@@ -46,7 +46,7 @@ Use `IF visible outcome + invisible dependency THEN keep and narrow`; otherwise 
 
 ### RESEARCH
 
-Build the source ledger before prose. For every number record unit, denominator, date, scope, source, and consequence. Seek at least two independent evidence modes for contested or high-stakes claims.
+Build the source ledger before prose. Assign stable claim (C), source (S), and evidence (E) IDs, record source access status and precise locator, and connect evidence to the claims it actually supports. Record units, denominators, dates, scope and baselines for quantities where applicable. Seek independent sources and complementary evidence modes for contested or high-stakes claims; report gaps when unavailable.
 
 ### ARGUMENT
 
@@ -58,7 +58,7 @@ Select a process, mechanism, investigation, or decision/risk shape. Each block m
 
 ### SCRIPT
 
-Draft from the approved outline. One local unit should carry one primary relationship. Define terms near use, narrate units with quantities, and use transitions because the logic requires them—not as verbal tics.
+Draft from a user-approved outline when approval is requested or already exists; otherwise use a clearly labeled provisional outline and continue. One local unit should carry one primary relationship. Define terms near use, narrate units with quantities, and use transitions because the logic requires them—not as verbal tics.
 
 ### VISUAL
 
@@ -66,11 +66,15 @@ Give each visual a job: show structure, animate process, scale quantity, decode 
 
 ### REVIEW
 
-Run the quality gates in the review reference. Check the first and last blocks together: the hook creates a relevant gap and the ending answers it with conditions or an explicitly justified uncertainty.
+Apply the criteria in [quality-gates](references/quality-gates.md). Check the first and last blocks together: the hook creates a relevant gap and the ending answers it with conditions or an explicitly justified uncertainty.
 
 ## Quality gates
 
-At minimum report these as `PASS`, `WARNING`, or `FAIL`: CORE QUESTION, SOURCE/EVIDENCE, LOGIC, COGNITIVE LOAD, NARRATIVE, EXPLANATION, TRANSITIONS, VISUAL, ENDING. A FAIL must include a concrete repair before delivery.
+Apply [quality-gates](references/quality-gates.md) to the applicable deliverable. For SCRIPT, REVIEW and FULL PIPELINE report all nine gates; for other modes report relevant gates and mark unassessable ones N/A with reason. Every WARNING or FAIL needs a concrete repair. A central unsupported factual claim or unsupported causal inference prevents a publication-ready designation; a clearly labeled draft with gaps may still be delivered.
+
+## Handoffs and revisions
+
+Keep C, S, E and outline block B IDs stable across artifacts, including script and visual dependencies. For independent stages, accept provided material and mark missing upstream IDs or verification instead of inventing them. When evidence or a claim changes, follow the affected links through argument, outline, script, visuals and review; revise only impacted items, rerun applicable gates and list unresolved gaps. See [handoffs](references/handoffs.md).
 
 ## Compatibility
 

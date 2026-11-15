@@ -1,6 +1,8 @@
 # Script Review
 
-| Gate | PASS/WARNING/FAIL | Evidence | Repair |
+Delivery status: publication-ready / draft with gaps / not assessed. Evidence access and limits:
+
+| Gate | PASS / WARNING / FAIL / N/A | C/E/B ID or exact location and evidence | Repair / reason N/A |
 |---|---|---|---|
 | CORE QUESTION | | | |
 | SOURCE/EVIDENCE | | | |
@@ -12,5 +14,4 @@
 | VISUAL | | | |
 | ENDING | | | |
 
-## Highest-priority repairs
-
+## Highest-priority repairs and affected downstream IDs

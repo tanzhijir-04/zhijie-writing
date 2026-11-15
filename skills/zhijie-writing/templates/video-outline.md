@@ -1,5 +1,9 @@
 # Video Outline
 
+## Core question, audience, scope and status
+
+Outline status: provisional / explicitly user-approved (record basis).
+
 ## Hook and information gap
 
 ## Knowledge states
@@ -8,8 +12,7 @@
 
 ## Blocks
 
-| # | Function | Input | New information | Output | Relation in | Relation out | Visual job |
-|---|---|---|---|---|---|---|---|
+| Block ID | Function | Input | New information | Output | Claim IDs | Evidence IDs | Relation in/out | Visual job |
+|---|---|---|---|---|---|---|---|---|
 
-## Ending closure
-
+## Ending closure and unresolved gaps
