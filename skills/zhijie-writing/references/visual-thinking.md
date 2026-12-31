@@ -1,5 +1,7 @@
 # Visual Thinking
 
+For timed editorial montage, use [分镜与动作交接](editorial-beats.md).
+
 For every dense claim, specify:
 
 ```text

@@ -1,9 +1,13 @@
 ---
 name: zhijie-writing
-description: "Use when a user asks for a knowledge-video topic, research brief, argument map, outline, script, visual plan, or structured review, especially for broad, evidence-sensitive, or technically complex subjects."
+description: "Use when a user asks for a knowledge-video topic, research brief, argument map, outline, script, visual plan, or structured review, especially for broad, evidence-sensitive, or technically complex subjects. Includes Chinese 正切报道脚本、逐镜分镜、动画拍点与视觉交接。"
 ---
 
 # Zhijie Writing Skill
+
+For 正切 video planning and revision, include the focus target, visual evidence, motion and aspect-specific safe placement from [镜头落点](references/editorial-beats.md#镜头落点) in the handoff. Keep production notes out of spoken text.
+
+For 正切 explanatory shorts, reporting, or a request for 晚点式分镜、纸偶舞台、财经拼贴, also read [分镜与动作交接](references/editorial-beats.md) in OUTLINE, SCRIPT, VISUAL, REVIEW and FULL PIPELINE. Preserve the requested scope. In VISUAL, pass the beat sheet to zhengqie-video when producing motion. Keep the default evidence standards.
 
 Create an explanatory video that leaves the viewer with a usable model, not a topic summary or imitation of a named creator. The core learning path is:
 
